@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6c0134/f/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 梵本般若波羅蜜多心經
+  edition:
+    short: f
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/F/F27/F27n1056.xml
+    old_id: F27n1056
+hash: sha256:8559e7ca6345a541ede87bd6ebbdcf875bea82af51cf9437c62c87baba69e411
