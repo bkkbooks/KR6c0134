@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6c0134_000.yaml, hash: 'sha256:8559e7ca6345a541ede87bd6ebbdcf875bea82af51cf9437c62c87baba69e411'}
-  - {seq: 1, filename: KR6c0134_001.yaml, hash: 'sha256:d912be5b0e0d4800bc163d7af37c827bfc082b4277d9fc91fac1191dcb825cda'}
+  - {seq: 1, filename: KR6c0134_001.yaml, hash: 'sha256:bcdd7c7ffd0a60d76628b1dad72d550b514ed876d4e199c941ac6e2337c27878'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6c0134_001.markers.yaml, hash: 'sha256:738b10f4a92752eca90863d40a0c95cf62327acb6925deaf61786fc2e4034bcb'}
+  - {seq: 0, role: markers, filename: assets/KR6c0134_000.markers.yaml, hash: 'sha256:3e04365ccd6a69e4115fa103d68a8210712b967ff2350e2944c6d9b8af628341'}
+  - {seq: 1, role: markers, filename: assets/KR6c0134_001.markers.yaml, hash: 'sha256:3e07be1c45fc557092a514aa07248c8dbf13144f2e1e776d54138a7c0f4a92b3'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 梵本般若波羅蜜多心經　　　　　感
   type: juan
   level: 1
-hash: sha256:7360cb19a2d4945d10c18fadb3805171b9b474fa40d203eae6756571db648210
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:e005bf2d66f52deb3802fc750c668e8cc2358cd31abd66a099cb3f3ff669fc9c
