@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6c0134/v1
 canonical_location: https://kanripo.org/bkk/KR6c0134/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 梵本般若波羅蜜多心經
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6c0134_000.yaml, hash: 'sha256:8559e7ca6345a541ede87bd6ebbdcf875bea82af51cf9437c62c87baba69e411'}
-  - {seq: 1, filename: KR6c0134_001.yaml, hash: 'sha256:bcdd7c7ffd0a60d76628b1dad72d550b514ed876d4e199c941ac6e2337c27878'}
+  - {seq: 1, filename: KR6c0134_001.yaml, hash: 'sha256:423f7f25437439ac82006e5fe95705a85882bd011ec079e1e4220082f81835cf'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6c0134_000.markers.yaml, hash: 'sha256:3e04365ccd6a69e4115fa103d68a8210712b967ff2350e2944c6d9b8af628341'}
-  - {seq: 1, role: markers, filename: assets/KR6c0134_001.markers.yaml, hash: 'sha256:3e07be1c45fc557092a514aa07248c8dbf13144f2e1e776d54138a7c0f4a92b3'}
+  - {seq: 1, role: markers, filename: assets/KR6c0134_001.markers.yaml, hash: 'sha256:3cd1706acc6c299c4fae1f00bf3cf4a5bf80eb220e90b98202c57e7055ce408d'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 梵本般若波羅蜜多心經　　　　　感
   type: juan
   level: 1
-hash: sha256:e005bf2d66f52deb3802fc750c668e8cc2358cd31abd66a099cb3f3ff669fc9c
+hash: sha256:32ba04c38d614631690450dd921d114e59f1b203e6da760241a152361e3d350a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
